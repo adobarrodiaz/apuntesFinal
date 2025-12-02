@@ -1,0 +1,33 @@
+Vivado Simulator v2023.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2023.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot TestBenchRISCVMulticiclo_behav xil_defaultlib.TestBenchRISCVMulticiclo -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture rtl of entity xil_defaultlib.clk_100Mhz_to_10Mhz [clk_100mhz_to_10mhz_default]
+Compiling architecture debouncerarch of entity xil_defaultlib.debouncer [\debouncer(bounce=100)\]
+Compiling architecture unidaddecontrolarch of entity xil_defaultlib.unidadDeControl [unidaddecontrol_default]
+Compiling architecture registroarch of entity xil_defaultlib.registro [registro_default]
+Compiling architecture multiplexor2a1arch of entity xil_defaultlib.multiplexor2a1 [multiplexor2a1_default]
+Compiling architecture behavioral of entity xil_defaultlib.BlockRam [blockram_default]
+Compiling architecture memoriaarch of entity xil_defaultlib.memoria [memoria_default]
+Compiling architecture extesniondesignoarch of entity xil_defaultlib.extesnionDeSigno [extesniondesigno_default]
+Compiling architecture bancoderegistrosarch of entity xil_defaultlib.bancoDeRegistros [bancoderegistros_default]
+Compiling architecture multiplexor4a1arch of entity xil_defaultlib.multiplexor4a1 [multiplexor4a1_default]
+Compiling architecture aluarch of entity xil_defaultlib.ALU [alu_default]
+Compiling architecture rutadedatosarch of entity xil_defaultlib.rutaDeDatos [rutadedatos_default]
+Compiling architecture behavioral of entity xil_defaultlib.conv_7seg [conv_7seg_default]
+Compiling architecture behavioral of entity xil_defaultlib.displays [displays_default]
+Compiling architecture riscvmulticicloarch of entity xil_defaultlib.RISCVMulticiclo [riscvmulticiclo_default]
+Compiling architecture behavior of entity xil_defaultlib.testbenchriscvmulticiclo
+Built simulation snapshot TestBenchRISCVMulticiclo_behav

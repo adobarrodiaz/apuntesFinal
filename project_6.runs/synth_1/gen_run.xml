@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1764634516">
+  <File Type="PA-TCL" Name="RISCVMulticiclo.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="RISCVMulticiclo_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="RISCVMulticiclo_reports.tcl"/>
+  <File Type="RDS-RDS" Name="RISCVMulticiclo.vds"/>
+  <File Type="RDS-UTIL" Name="RISCVMulticiclo_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="RISCVMulticiclo_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="RISCVMulticiclo.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="RISCVMulticiclo_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="RISCVMulticiclo_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/p6/ALU.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/ALU.vhd"/>
+        <Attr Name="ImportTime" Val="1764591990"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/BlockRam_J.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/BlockRam_J.vhd"/>
+        <Attr Name="ImportTime" Val="1764592007"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/bancoDeRegistros.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/bancoDeRegistros.vhd"/>
+        <Attr Name="ImportTime" Val="1764591993"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/clk_100Mhz_to_10Mhz.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/clk_100Mhz_to_10Mhz.vhd"/>
+        <Attr Name="ImportTime" Val="1764592017"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/conv_7seg.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/conv_7seg.vhd"/>
+        <Attr Name="ImportTime" Val="1764592009"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/debouncer.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/debouncer.vhd"/>
+        <Attr Name="ImportTime" Val="1764592014"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/displays.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/displays.vhd"/>
+        <Attr Name="ImportTime" Val="1764592012"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/extensionDeSigno.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/extensionDeSigno.vhd"/>
+        <Attr Name="ImportTime" Val="1764592003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/memoria.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/memoria.vhd"/>
+        <Attr Name="ImportTime" Val="1764592005"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/multiplexor2a1.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/multiplexor2a1.vhd"/>
+        <Attr Name="ImportTime" Val="1764591998"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/multiplexor4a1.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/multiplexor4a1.vhd"/>
+        <Attr Name="ImportTime" Val="1764592000"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/registro.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/registro.vhd"/>
+        <Attr Name="ImportTime" Val="1764591995"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/rutaDeDatos.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/rutaDeDatos.vhd"/>
+        <Attr Name="ImportTime" Val="1764591987"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/unidadDeControl.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/unidadDeControl.vhd"/>
+        <Attr Name="ImportTime" Val="1764591984"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/p6/RISCVMulticiclo.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/RISCVMulticiclo.vhd"/>
+        <Attr Name="ImportTime" Val="1764591982"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="RISCVMulticiclo"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/p6/Basys3_Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/Alex/Downloads/p6/Basys3_Master.xdc"/>
+        <Attr Name="ImportTime" Val="1764592021"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2019">
+      <Desc>Vivado Synthesis Defaults</Desc>
+    </StratHandle>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>
